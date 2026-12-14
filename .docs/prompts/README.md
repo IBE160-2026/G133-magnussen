@@ -8,15 +8,14 @@ The project was developed individually, primarily using ChatGPT for guidance, Vi
 
 ## Documentation
 
-The collected conversation records cover:
+The collected prompt documentation is organized into six files:
 
-- Product Brief and project planning
-- PRD development and revisions
-- Requirements and architecture
-- UX design and prototyping
-- GitHub and BMAD workflows
-- API configuration and AI provider evaluation
-- Troubleshooting, testing and development decisions
+- [01 – Product Brief](01-product-brief.md)
+- [02 – Product Brief, PRD and Architecture](02-product-brief-prd-architecture.md)
+- [03 – PRD Revisions](03-prd-revisions.md)
+- [04 – PRD Feedback and UX Design](04-prd-feedback-ux-design.md)
+- [05 – GitHub and BMAD Setup](05-github-bmad-setup.md)
+- [06 – API Troubleshooting and Testing](06-api-troubleshooting.md)
 
 ## Scope and limitations
 
