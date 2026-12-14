@@ -13,6 +13,23 @@ This repository contains the application and records how the group developed and
 - [Setup and demo on macOS](app/README.md)
 - [Submission test](app/TESTLOGG.md)
 
+### Testing with and without AI generation
+
+The bundled demo PDF (`app/demo-anatomi-ai-study-buddy.pdf`) is intended for demonstration without an API key. Keep AI generation disabled when testing this file.
+
+To test actual AI generation, use another text-based PDF and configure your own API key according to the setup instructions.
+
+**Verified test results (14 December 2026):**
+
+- Successful local startup from a fresh GitHub clone.
+- All 48 automated tests passed.
+- The offline demo works without an API key.
+- AI generation was successfully tested with two different PDF documents.
+
+**Known limitation:** AI generation with the bundled demo PDF may fail. The underlying cause has not been confirmed.
+
+API keys must not be committed to the repository.
+
 ## Planning and development
 
 - [Product brief](product-brief.md)
