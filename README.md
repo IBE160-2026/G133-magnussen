@@ -24,5 +24,6 @@ This repository contains the application and records how the group developed and
 - [Epics and user stories](.docs/planning-artifacts/epics.md)
 - [Sprint planning](.docs/planning-artifacts/sprint-plan.md) and [BMAD sprint status](.docs/planning-artifacts/sprint-status.yaml)
 - [Development iterations](.docs/planning-artifacts/forarbeid/iterasjoner.md)
+- [AI prompt documentation](.docs/prompts/README.md)
 
 The application code and demo PDF are in `app/`. Planning documents are in `.docs/planning-artifacts/`, and project logs are in `.logs/`.
